@@ -1,1 +1,1 @@
-Tasks/breaking changes break-down. Reference page[Issues](https://github.com/SumoLogic/elasticsearch-client/issues).
+Tasks/breaking changes break-down. Reference page [Issues](https://github.com/SumoLogic/elasticsearch-client/issues).
